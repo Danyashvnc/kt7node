@@ -1,0 +1,16 @@
+{
+  "name": "32",
+  "version": "1.0.0",
+  "description": "```bash # 1. Создайте папку проекта и перейдите в неё mkdir kt7 && cd kt7",
+  "main": "01_connection.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "mysql2": "^3.22.3"
+  }
+}
